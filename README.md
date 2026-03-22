@@ -5,6 +5,31 @@ A comprehensive, full-stack solution designed to predict customer churn and gene
 ## 🚀 Project Overview
 This system combines a high-performance **FastAPI backend** with a modern **React frontend** to provide business analysts with actionable insights. It uses a hybrid approach of rule-based logic and GenAI simulation to interpret complex customer behaviors.
 
+## 🤝 Collaboration
+
+This project was developed collaboratively with [Arunika](https://github.com/Arunika7) as part of a team-based implementation.
+
+---
+
+## 👨‍💻 My Contribution
+
+I contributed to the **Machine Learning pipeline** of the system, focusing on churn prediction using classification techniques.
+
+### 🔹 Key Contributions
+
+- 🌳 Implemented **Random Forest Classifier** for customer churn prediction  
+- 📊 Worked on **model training and inference pipeline** (`ml/inference.py`)  
+- 🧠 Contributed to **feature engineering and preprocessing** for improving prediction accuracy  
+- 📈 Assisted in integrating ML outputs with backend APIs for real-time predictions  
+- ⚙️ Supported optimization of prediction performance for batch analytics  
+
+---
+
+## 🎯 My Role Summary
+
+Focused on **ML model development and prediction logic**, enabling the system to accurately identify high-risk customers and support data-driven retention strategies.
+
+
 ## ✨ Key Features included in this project
 
 ### 🧠 Backend (Python & FastAPI)
